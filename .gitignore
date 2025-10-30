@@ -1,0 +1,11 @@
+# Android build files
+.gradle/
+build/
+local.properties
+
+# Ignore raw models
+app/src/main/res/raw/*
+
+# Ignore user-specific stuff
+.idea/
+*.iml
